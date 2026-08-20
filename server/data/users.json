@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1770036626813",
+    "name": "giri",
+    "email": "giri@gmail.com",
+    "loginId": "giri123",
+    "password": "$2b$10$dCB.4qvft6g7xjDqBb2jc.lHDZNO0lp6.VDOHHeXOHUHyQkAIK5Nu",
+    "age": "",
+    "gender": "",
+    "bloodGroup": "",
+    "phone": ""
+  },
+  {
+    "id": "1770886967076",
+    "name": "Persistence Test",
+    "email": "test_1770886966937@test.com",
+    "password": "$2b$10$ztFUTOaTs3.BQR.tHcCe7.h25MK/bs7PyhMlXu7Wk37Csz.0DaNoy",
+    "loginId": "testuser_1770886966937",
+    "age": "",
+    "gender": "",
+    "bloodGroup": "",
+    "phone": ""
+  },
+  {
+    "id": "1770887086432",
+    "name": "naresh",
+    "email": "naresh@gmail.com",
+    "password": "$2b$10$54DR77V83rq/2IjcAsk.Y.wGaJa3qwRaOxExYkBmRvLBjYw2mq626",
+    "loginId": "nareshcric",
+    "age": "20",
+    "gender": "Male",
+    "bloodGroup": "B+",
+    "phone": "9894252176"
+  },
+  {
+    "id": "1787147198399",
+    "name": "JANAGAN B",
+    "email": "ijanaa71@gmail.com",
+    "password": "$2b$10$xKmM13kwL8fMtK4L0c2UGegYCU5tn5OxZH2MwalbhcXHyUdaNZT9q",
+    "loginId": "ijanaa71@gmail.com",
+    "age": "20",
+    "gender": "Male",
+    "bloodGroup": "O+",
+    "phone": "+91 98765 43210"
+  },
+  {
+    "id": "1787218427772",
+    "name": "Test Patient",
+    "email": "testpatient@medasist.ai",
+    "password": "$2b$10$J1bV8O4HzawQwb7g/M4uEuhCygm1QMtS44p0DaLjCPCEvdp/e5xoO",
+    "loginId": "testpatient",
+    "age": "",
+    "gender": "",
+    "bloodGroup": "",
+    "phone": ""
+  },
+  {
+    "id": "1787218524316",
+    "name": "Tyson",
+    "email": "ialone9725@gmail.com",
+    "password": "$2b$10$SgtDHgNft4T0QMH66lHNbuYF/btHt03pzRzX6VovpdAaLznSQIaw.",
+    "loginId": "Tyson17",
+    "age": "",
+    "gender": "",
+    "bloodGroup": "",
+    "phone": ""
+  }
+]

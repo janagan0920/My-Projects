@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#090d16"/>
+  
+  <!-- Outer X-Ray Frame -->
+  <rect x="30" y="30" width="540" height="740" rx="16" fill="#0b0f19" stroke="#1e293b" stroke-width="2"/>
+  
+  <!-- Header -->
+  <text x="60" y="80" font-family="Arial" font-size="20" font-weight="bold" fill="#06b6d4">RADIOLOGY DEPT - THORACIC X-RAY</text>
+  <text x="60" y="105" font-family="Arial" font-size="13" fill="#94a3b8">Patient ID: PAT-884920 | Projection: AP Chest | View: Erect</text>
+  <line x1="60" y1="120" x2="540" y2="120" stroke="#06b6d4" stroke-dasharray="4 4"/>
+  
+  <!-- X-Ray Rib Cage Artwork -->
+  <g opacity="0.85">
+    <!-- Spine -->
+    <rect x="290" y="180" width="20" height="420" rx="6" fill="#334155"/>
+    
+    <!-- Ribs Left -->
+    <path d="M 290 220 Q 150 250 180 320" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 290 280 Q 130 310 170 380" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 290 340 Q 120 370 160 440" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 290 400 Q 130 430 170 500" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    
+    <!-- Ribs Right -->
+    <path d="M 310 220 Q 450 250 420 320" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 310 280 Q 470 310 430 380" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 310 340 Q 480 370 440 440" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 310 400 Q 470 430 430 500" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="round"/>
+    
+    <!-- Lungs -->
+    <ellipse cx="210" cy="360" rx="75" ry="130" fill="rgba(6, 182, 212, 0.12)"/>
+    <ellipse cx="390" cy="360" rx="75" ry="130" fill="rgba(6, 182, 212, 0.12)"/>
+    
+    <!-- Heart Silhouette -->
+    <path d="M 270 380 Q 320 450 360 420 Q 380 390 320 350 Z" fill="rgba(255, 255, 255, 0.25)"/>
+  </g>
+  
+  <!-- Annotation Overlay -->
+  <rect x="60" y="650" width="480" height="90" rx="10" fill="rgba(19, 27, 46, 0.9)" stroke="#06b6d4"/>
+  <text x="80" y="680" font-family="Arial" font-size="14" font-weight="bold" fill="#06b6d4">AI RADIOLOGY IMPRESSION:</text>
+  <text x="80" y="705" font-family="Arial" font-size="13" fill="#e2e8f0">Clear pulmonary fields bilaterally. No pleural effusion or pneumothorax.</text>
+  <text x="80" y="725" font-family="Arial" font-size="13" fill="#10b981">Assessed Risk: Low (0 pathologies detected)</text>
+</svg>

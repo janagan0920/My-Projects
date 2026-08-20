@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#f8fafc"/>
+  <rect x="30" y="30" width="540" height="740" rx="16" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Clinic Header -->
+  <text x="60" y="85" font-family="Arial" font-size="22" font-weight="bold" fill="#0284c7">DR. ALBERT FLORES, M.D.</text>
+  <text x="60" y="108" font-family="Arial" font-size="13" fill="#64748b">Senior Neurologist &amp; Clinical Specialist • Reg No: MED-99482</text>
+  <text x="60" y="128" font-family="Arial" font-size="13" fill="#64748b">St. Mary Medical Center, Tel: +1 (555) 019-2834</text>
+  <line x1="60" y1="145" x2="540" y2="145" stroke="#0284c7" stroke-width="3"/>
+  
+  <!-- Patient Info -->
+  <text x="60" y="180" font-family="Arial" font-size="14" fill="#334155"><tspan font-weight="bold">Patient Name:</tspan> Jane Doe</text>
+  <text x="360" y="180" font-family="Arial" font-size="14" fill="#334155"><tspan font-weight="bold">Date:</tspan> 2026-08-19</text>
+  <text x="60" y="205" font-family="Arial" font-size="14" fill="#334155"><tspan font-weight="bold">Age / Gender:</tspan> 29 / Female</text>
+  <text x="360" y="205" font-family="Arial" font-size="14" fill="#334155"><tspan font-weight="bold">Rx ID:</tspan> RX-774921</text>
+  
+  <!-- Rx Symbol -->
+  <text x="60" y="270" font-family="Georgia" font-size="42" font-weight="bold" fill="#0284c7">℞</text>
+  
+  <!-- Medicines List -->
+  <g transform="translate(60, 290)">
+    <rect x="0" y="0" width="480" height="70" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="16" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#0f172a">1. Amoxicillin 500mg Capsule</text>
+    <text x="16" y="52" font-family="Arial" font-size="13" fill="#475569">Sig: 1 capsule TID (every 8 hours) after meals x 5 days</text>
+
+    <rect x="0" y="85" width="480" height="70" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="16" y="115" font-family="Arial" font-size="16" font-weight="bold" fill="#0f172a">2. Paracetamol 650mg Tablet</text>
+    <text x="16" y="137" font-family="Arial" font-size="13" fill="#475569">Sig: 1 tablet PRN (as needed) for body ache / fever (Max 3/day)</text>
+
+    <rect x="0" y="170" width="480" height="70" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="16" y="200" font-family="Arial" font-size="16" font-weight="bold" fill="#0f172a">3. Multivitamin + Zinc Supplement</text>
+    <text x="16" y="222" font-family="Arial" font-size="13" fill="#475569">Sig: 1 tablet daily after breakfast x 14 days</text>
+  </g>
+  
+  <!-- Doctor Signature & Stamp -->
+  <g transform="translate(360, 620)">
+    <path d="M 10 30 Q 30 5 60 25 T 110 20" stroke="#0284c7" stroke-width="3" fill="none"/>
+    <line x1="0" y1="45" x2="160" y2="45" stroke="#94a3b8" stroke-width="1"/>
+    <text x="20" y="65" font-family="Arial" font-size="12" font-weight="bold" fill="#475569">Dr. Albert Flores</text>
+    <text x="25" y="80" font-family="Arial" font-size="10" fill="#94a3b8">Authorized Signature</text>
+  </g>
+</svg>
